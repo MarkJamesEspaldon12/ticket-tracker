@@ -75,3 +75,4 @@ def create_app(db_url=None):
         return Response(generate_latest(), content_type=CONTENT_TYPE_LATEST)
 
     return app
+# TT-03
